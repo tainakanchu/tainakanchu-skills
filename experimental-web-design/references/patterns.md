@@ -12,6 +12,16 @@
 | [Tetrageddon](https://tetrageddon.com/) | クッキー同意や顧客アンケートのパロディで、いつもなら閉じるUIを作品の入口にする。 | 音楽アーカイブに架空の機材チェック画面を置き、一項目を選ぶと試聴素材が出てくる。 |
 | [JODI](https://wwwwwwwww.jodi.org/) | 読み込みに失敗したような緑の記号列で、表示が正常かどうかを迷わせる。 | 任意の作品ページを壊れた目録のように見せ、繰り返し現れる記号を操作の手がかりにする。 |
 
+## Neocities で参考を探す
+
+音楽シーンと手作りの Web が重なる実例は [hyperpop](https://neocities.org/browse?tag=hyperpop) から探す。意外な操作を見たいときは [netart](https://neocities.org/browse?tag=netart)、画面の過密さを見たいときは [maximalism](https://neocities.org/browse?tag=maximalism) も辿る。気になったページを開き、作り手が何に熱中しているか、その気持ちがどのコンテンツや操作に表れているかを拾う。
+
+| 参考ページ | 抽出する要素 |
+|---|---|
+| [Euphonium Records](https://euphoniumrecords.neocities.org/) | ネットレーベルのリリース告知の蓄積が、そのホームページの主役になる。レーベルなら作品画像、日付、試聴を、そのシーンのフライヤーに近い組み方で並べる。 |
+| [Lemon+Blood](https://lemonandblood.neocities.org/) | ゲーム制作の告知、日記、音楽やゲームのおすすめが同居する。ポートフォリオで、完成品と制作中に触れていたものを同じページに置く。 |
+| [100 gecs Tree](https://100gecstree.neocities.org/) | アルバムジャケットの木一本に、歴史、地図、ギャラリーを割く。小さな題材から、そのファンが辿りたい順路を考える。 |
+
 ## 組み合わせ例
 
 - **ZINE フェア**。固定した日程表の上を短い出展者名が横切り、写真の縁に乗った番号を押すと誌面がめくれる。来場情報は同じ画面にある。

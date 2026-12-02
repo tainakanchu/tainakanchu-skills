@@ -40,6 +40,14 @@ gh skill list --agent claude-code --scope user
 
 Claude Code では `/experimental-web-design` で呼び出せます。プロジェクト単位で入れる場合は、対象の Git リポジトリ内で `--scope project` を指定します。
 
+### バージョンを固定する
+
+[GitHub Releases](https://github.com/tainakanchu/tainakanchu-skills/releases) のタグはリポジトリ全体の版です。版を省略すると、`gh skill install` は最新のタグ付きReleaseを参照します。特定の版を再現するには `--pin` を指定します。
+
+```sh
+gh skill install tainakanchu/tainakanchu-skills experimental-web-design/SKILL.md --agent codex --scope user --pin v0.1.0
+```
+
 ### 更新
 
 GitHub CLI でインストールしたスキルの更新を確認できます。プロジェクト単位で入れた場合は、そのリポジトリ内で実行します。
