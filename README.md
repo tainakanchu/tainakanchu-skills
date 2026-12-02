@@ -73,3 +73,18 @@ cp -R tainakanchu-skills/experimental-web-design "$HOME/.agents/skills/"
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` |
 
 プロジェクト単位のパスは、対象リポジトリのルートからの相対パスです。
+
+## リリースを公開する
+
+公開したいコミットに `vX.Y.Z` 形式の Git タグを付けて push すると、[GitHub Actions](.github/workflows/release.yml) が3つのスキルを含む GitHub Release を作り、リリースノートを自動生成します。
+
+たとえば次の版を `v0.1.1` にする場合は、公開したい変更を `master` に反映してから実行します。
+
+```sh
+git switch master
+git pull --ff-only origin master
+git tag -a v0.1.1 -m "v0.1.1"
+git push origin v0.1.1
+```
+
+実行結果は [Actions](https://github.com/tainakanchu/tainakanchu-skills/actions/workflows/release.yml) で、公開した版は [Releases](https://github.com/tainakanchu/tainakanchu-skills/releases) で確認できます。
