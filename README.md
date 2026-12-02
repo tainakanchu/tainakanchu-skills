@@ -1,0 +1,67 @@
+# tainakanchu-skills
+
+Codex CLI や Claude Code で使える [Agent Skills](https://agentskills.io/) のコレクションです。
+
+| スキル | できること |
+| --- | --- |
+| [`experimental-web-design`](experimental-web-design/SKILL.md) | 草率季や旧 PC Music に着想を得た、原色・はみ出し・奇妙な動き・意図的な使いづらさのある Web サイトを設計、実装、講評する |
+| [`photo-curator`](photo-curator/SKILL.md) | 大量の写真や動画を選別して HTML ギャラリーにする。実行には `uv`、`exiftool`、`ffmpeg` が必要 |
+| [`windows-disk-cleanup`](windows-disk-cleanup/SKILL.md) | Windows や WSL2 のディスク使用量を調べ、整理できる候補を洗い出す |
+
+## GitHub CLI でインストール
+
+`gh skill` は [GitHub CLI 2.90.0 以降](https://blog.github.com/changelog/2026-04-16-manage-agent-skills-with-github-cli/)に含まれています。`gh skill --help` が表示されなければ、[GitHub CLI を更新](https://cli.github.com/)してください。未ログインなら `gh auth login` を実行します。
+
+このリポジトリではスキルをルート直下に置いているので、[リポジトリ内の `SKILL.md` のパス](https://cli.github.com/manual/gh_skill_install)を指定します。別のスキルを入れる場合は、一覧にあるディレクトリ名に置き換えてください。
+
+### Codex CLI
+
+どのプロジェクトからでも使えるように入れるには、`--scope user` を指定します。
+
+```sh
+gh skill install tainakanchu/tainakanchu-skills experimental-web-design/SKILL.md --agent codex --scope user
+gh skill list --agent codex --scope user
+```
+
+特定のプロジェクトでだけ使う場合は、対象の Git リポジトリ内で実行します。
+
+```sh
+gh skill install tainakanchu/tainakanchu-skills experimental-web-design/SKILL.md --agent codex --scope project
+```
+
+Codex の入力欄で `$experimental-web-design` を指定して使えます。たとえば「`$experimental-web-design` を使って、原色と意図的な使いづらさのあるZINEフェアのサイトを作って」。
+
+### Claude Code
+
+```sh
+gh skill install tainakanchu/tainakanchu-skills experimental-web-design/SKILL.md --agent claude-code --scope user
+gh skill list --agent claude-code --scope user
+```
+
+Claude Code では `/experimental-web-design` で呼び出せます。プロジェクト単位で入れる場合は、対象の Git リポジトリ内で `--scope project` を指定します。
+
+### 更新
+
+GitHub CLI でインストールしたスキルの更新を確認できます。プロジェクト単位で入れた場合は、そのリポジトリ内で実行します。
+
+```sh
+gh skill update experimental-web-design --dry-run
+gh skill update experimental-web-design
+```
+
+## 手動でインストール
+
+`gh skill` が使えない環境では、Git で取得し、`SKILL.md`、`references/`、`scripts/` を含むスキルのディレクトリごとコピーできます。以下は Codex CLI のユーザー単位に初めて入れる例です。
+
+```sh
+git clone https://github.com/tainakanchu/tainakanchu-skills.git
+mkdir -p "$HOME/.agents/skills"
+cp -R tainakanchu-skills/experimental-web-design "$HOME/.agents/skills/"
+```
+
+| エージェント | ユーザー単位 | プロジェクト単位 |
+| --- | --- | --- |
+| Codex CLI | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+
+プロジェクト単位のパスは、対象リポジトリのルートからの相対パスです。
