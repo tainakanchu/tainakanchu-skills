@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "tainakanchu-skills",
+  "description": "tainakanchu の Agent Skills コレクション",
+  "owner": {
+    "name": "tainakanchu",
+    "url": "https://github.com/tainakanchu"
+  },
+  "plugins": [
+    {
+      "name": "experimental-web-design",
+      "source": "./experimental-web-design",
+      "description": "原色・はみ出し・奇妙な動き・意図的な使いづらさのある Web サイトを設計、実装、講評する",
+      "category": "design",
+      "tags": ["web", "design", "frontend"]
+    },
+    {
+      "name": "photo-curator",
+      "source": "./photo-curator",
+      "description": "大量の写真や動画を選別して HTML ギャラリーにする（uv・exiftool・ffmpeg が必要）",
+      "category": "productivity",
+      "tags": ["photo", "exif", "gallery"]
+    },
+    {
+      "name": "windows-disk-cleanup",
+      "source": "./windows-disk-cleanup",
+      "description": "Windows や WSL2 のディスク使用量を調べ、整理できる候補を洗い出す",
+      "category": "productivity",
+      "tags": ["windows", "wsl", "disk"]
+    }
+  ]
+}

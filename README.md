@@ -8,6 +8,19 @@ Codex CLI や Claude Code で使える [Agent Skills](https://agentskills.io/) �
 | [`photo-curator`](photo-curator/SKILL.md) | 大量の写真や動画を選別して HTML ギャラリーにする。実行には `uv`、`exiftool`、`ffmpeg` が必要 |
 | [`windows-disk-cleanup`](windows-disk-cleanup/SKILL.md) | Windows や WSL2 のディスク使用量を調べ、整理できる候補を洗い出す |
 
+## Claude Code のプラグインマーケットプレイスからインストール
+
+このリポジトリは Claude Code の[プラグインマーケットプレイス](https://code.claude.com/docs/en/plugins/create-marketplace)としても使えます（[`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)）。スキルごとに 1 つのプラグインになっているので、必要なものだけ入れられます。
+
+```sh
+claude plugin marketplace add tainakanchu/tainakanchu-skills
+claude plugin install experimental-web-design@tainakanchu-skills
+```
+
+Claude Code のセッション内では `/plugin marketplace add tainakanchu/tainakanchu-skills` のあと `/plugin` から選んでも入れられます。プラグインとして入れたスキルは `/experimental-web-design:experimental-web-design` のように、プラグイン名つきで呼び出します。
+
+プラグインには `version` を付けていないため、コミットごとに新しい版として扱われます。更新は `claude plugin marketplace update tainakanchu-skills` のあと `/reload-plugins` で反映されます。
+
 ## GitHub CLI でインストール
 
 `gh skill` は [GitHub CLI 2.90.0 以降](https://blog.github.com/changelog/2026-04-16-manage-agent-skills-with-github-cli/)に含まれています。`gh skill --help` が表示されなければ、[GitHub CLI を更新](https://cli.github.com/)してください。未ログインなら `gh auth login` を実行します。
