@@ -89,15 +89,15 @@ cp -R tainakanchu-skills/experimental-web-design "$HOME/.agents/skills/"
 
 ## リリースを公開する
 
-公開したいコミットに `vX.Y.Z` 形式の Git タグを付けて push すると、[GitHub Actions](.github/workflows/release.yml) が3つのスキルを含む GitHub Release を作り、リリースノートを自動生成します。
+`master` に push すると、[GitHub Actions](.github/workflows/release.yml) が前回のタグからのコミットを見て次の版を決め、タグと GitHub Release を作ります。リリースノートは自動生成です。
 
-たとえば次の版を `v0.1.1` にする場合は、公開したい変更を `master` に反映してから実行します。
+| 前回のタグ以降のコミット | 上がる桁 |
+| --- | --- |
+| `feat!:` のような `!` 付き、または本文に `BREAKING CHANGE:` | メジャー |
+| `feat:` | マイナー |
+| `fix:`、`perf:`、`refactor:` | パッチ |
+| `docs:`、`ci:`、`chore:` などだけ | リリースしない |
 
-```sh
-git switch master
-git pull --ff-only origin master
-git tag -a v0.1.1 -m "v0.1.1"
-git push origin v0.1.1
-```
+手で版を決めたいときは、これまでどおり `vX.Y.Z` 形式のタグを push しても Release が作られます。
 
 実行結果は [Actions](https://github.com/tainakanchu/tainakanchu-skills/actions/workflows/release.yml) で、公開した版は [Releases](https://github.com/tainakanchu/tainakanchu-skills/releases) で確認できます。
