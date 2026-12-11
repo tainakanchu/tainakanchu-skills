@@ -10,7 +10,7 @@
     {
       "name": "experimental-web-design",
       "source": "./experimental-web-design",
-      "description": "原色・はみ出し・奇妙な動き・意図的な使いづらさのある Web サイトを設計、実装、講評する",
+      "description": "アプリが大切にしているものを読み取り、その価値から導いた壊れ方で実験的なデザインを設計、実装、講評する",
       "category": "design",
       "tags": ["web", "design", "frontend"]
     },

@@ -4,7 +4,7 @@ Codex CLI や Claude Code で使える [Agent Skills](https://agentskills.io/) �
 
 | スキル | できること |
 | --- | --- |
-| [`experimental-web-design`](experimental-web-design/SKILL.md) | 草率季や旧 PC Music に着想を得た、原色・はみ出し・奇妙な動き・意図的な使いづらさのある Web サイトを設計、実装、講評する |
+| [`experimental-web-design`](experimental-web-design/SKILL.md) | アプリが大切にしているものを読み取り、その価値から導いた壊れ方で実験的なデザインを設計、実装、講評する |
 | [`photo-curator`](photo-curator/SKILL.md) | 大量の写真や動画を選別して HTML ギャラリーにする。実行には `uv`、`exiftool`、`ffmpeg` が必要 |
 | [`windows-disk-cleanup`](windows-disk-cleanup/SKILL.md) | Windows や WSL2 のディスク使用量を調べ、整理できる候補を洗い出す |
 
@@ -42,7 +42,7 @@ gh skill list --agent codex --scope user
 gh skill install tainakanchu/tainakanchu-skills experimental-web-design/SKILL.md --agent codex --scope project
 ```
 
-Codex の入力欄で `$experimental-web-design` を指定して使えます。たとえば「`$experimental-web-design` を使って、原色と意図的な使いづらさのあるZINEフェアのサイトを作って」。
+Codex の入力欄で `$experimental-web-design` を指定して使えます。たとえば「`$experimental-web-design` を使って、このアプリが大切にしていることから壊し方を決めて、様子がおかしいトップページを作って」。
 
 ### Claude Code
 
